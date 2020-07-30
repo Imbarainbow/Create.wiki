@@ -8,14 +8,15 @@
 
 ### 核心特色
 * [在机械动力中的基本转动](https://github.com/ImbaRainbow/Create.Wiki/wiki/The-Basics-of-Rotation-in-Create)
-* [应力单元的容量及影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/Stress-Units,-Capacity-and-Impact)
+* [应力的容量及影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/Stress-Units,-Capacity-and-Impact)
 * [[材料|Create's Materials]]
 
 ### 模块Modules
 * [机械动力|蓝图](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Schematics)
-* [机械动力|Curiosities](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Curiosities)
-* [机械动力|Palettes](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Palettes)
+* [机械动力|探索](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Curiosities)
+* [机械动力|装饰](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Palettes)
 
 
 感谢你游玩本模组，也请期待我们在未来更新中为你们带来的新创意以及新玩法。
-我们将永远感谢那些在[Issue Tracker](https://github.com/simibubi/Create/issues)上为我们发布bug,增强功能,提供建议的人
+我们将永远感谢那些在[Issue Tracker](https://github.com/simibubi/Create/issues)上为我们提供bug，提供建议的人。
+
