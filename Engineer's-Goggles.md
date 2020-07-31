@@ -6,7 +6,7 @@
 
 ![](https://i.imgur.com/wIekE4l.png)
 
-## 用途
+## 使用方法
 
 必须在装备栏中佩戴工程师护目镜
 
@@ -24,7 +24,7 @@
 
 ![](https://i.imgur.com/VnOAvSD.png)
 
-[[应力表|Stressometer]] 可以被相同的方式查看，但是将显示应力系统正在消耗的 [[应力消耗|Stress-Units%2C-Capacity-and-Impact]] 的百分比，系统剩余基本应力容量及剩余容量占当前RPM系统下的应力容量
+可以以相同方式查看 [[应力表|Stressometer]]，但是会显示应力系统目前消耗 [[应力|Stress-Units%2C-Capacity-and-Impact]] 的百分比，系统剩余的基本应力容量及剩余容量占当前应力系统下的应力容量
 ![](https://i.imgur.com/aD9E0Fl.png)
 
 ## 颜色速度代码
