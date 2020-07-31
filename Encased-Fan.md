@@ -6,7 +6,7 @@
 
 ## 大量物品处理
 
-当鼓风机的气流通过[水](http://minecraft.gamepedia.com/Water)，[岩浆](http://minecraft.gamepedia.com/Lava)，或者[火焰](http://minecraft.gamepedia.com/Fire)时，相关方块下游的气流将会根据特定的配方处理通过的物品。包含水的气流将应用[洗涤配方](Bulk-Washing-Recipes)，包含岩浆的气流将像[熔炉](http://minecraft.gamepedia.com/Furnace)一样冶炼物品，但不会应用[烟熏炉](http://minecraft.gamepedia.com/Smoker)的配方。包含火的气流将像[烟熏炉](http://minecraft.gamepedia.com/Smoker)一样熏制食物。 这些配方都可以应用在[[传送带]]上的物品。
+当鼓风机的气流通过[水](http://minecraft.gamepedia.com/Water)，[岩浆](http://minecraft.gamepedia.com/Lava)，或者[火焰](http://minecraft.gamepedia.com/Fire)时，相关方块下游的气流将会根据特定的配方处理通过的物品。包含水的气流将应用[洗涤配方](Bulk-Washing-Recipes)，包含岩浆的气流将像[熔炉](http://minecraft.gamepedia.com/Furnace)一样冶炼物品，但不会应用[烟熏炉](http://minecraft.gamepedia.com/Smoker)的配方。包含火的气流将像[烟熏炉](http://minecraft.gamepedia.com/Smoker)一样熏制食物。 这些配方都可以在[[传送带]]上的物品应用。
 
 **警告：** 如果你将不存在冶炼配方中的物品进行冶炼（例如工具以及烟熏食品），这些物品将会被 **焚烧**。如果你不小心将错误的物品进行冶炼，这将会导致灾难性的后果，又或者说你只是把这个当做一个垃圾桶来处理物品。过滤器可以帮助控制需要进行冶炼的物品。
 
