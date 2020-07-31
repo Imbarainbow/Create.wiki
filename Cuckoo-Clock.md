@@ -1,5 +1,5 @@
 ![](https://i.imgur.com/C6V8Fc8.jpg)
 
-The Cuckoo Clock is a handy piece of furniture inside an engineers' living room. When powered with rotational force from the back, it will display the current time. At two times of the day, the cuckoo clock will ring and play a little animation:
-* A tiny pig will pop out at 12pm
-* A tiny creeper will show at sun-down, right when it's possible to sleep  
+布谷鸟闹钟是工程师卧室里的一件方便的家具。当在后方接收到动力时，它将显示当前时间。在一天中的两个特定时间，布谷鸟闹钟钟会响起，并播放一些动画：
+* 一只小猪会在晚上 12 点跳出来
+* 一个小爬行者会在太阳落山时出现，意味着在这个时候你可以睡觉了
