@@ -1,10 +1,10 @@
 欢迎来到机械动力 Wiki！
 在这里你可以找到此模组所有的详细信息
 如果我们还没记录您要查找的内容，请先参考以下内容：
-* **JEI** 显示了在Create中添加的合成表以及其合成类型
-* **游戏中的 tooltips** 用于描述各个方块和物品
+* **JEI** 显示了在机械动力中添加的合成表以及其合成类型
+* **游戏中的 tooltips** 描述了各个方块和物品的具体信息
 * [视频集](https://www.youtube.com/playlist?list=PLyADkcfPLU8ywCXZPaDbQ_JZJL0CGDN5Z) 展示了这个模组的各个方面的内容
-* [反馈和帮助](https://discordapp.com/invite/hmaD7Se) 提出问题及建议的渠道。
+* [反馈和帮助](https://discordapp.com/invite/hmaD7Se) 提出问题及建议的渠道
 
 ### 核心特色
 * [在机械动力中的基本转动](https://github.com/ImbaRainbow/Create.Wiki/wiki/The-Basics-of-Rotation-in-Create)
