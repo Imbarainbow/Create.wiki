@@ -1,33 +1,33 @@
-**Coal** is a material generated in the world as **Coal Ore**, and **Charcoal** is a similar material obtained from smelting [[wood]]. Coal can be crafted into **Blocks of Coal**. Among the many functions of coal and charcoal, they can be used to power [[Furnace Engines|Furnace Engine]].
+**煤炭** 是以 **煤矿** 形式自然生成在世界的一种材料。由烧炼[[原木]]得来的 **木炭** 也是一种与煤炭类似的材料。煤炭可以被合成为 **煤炭块**。煤和木炭的有许多功能，其中之一就是它们可以用来为[[熔炼引擎|Furnace Engine]]提供动力。
 
-## Obtaining
-### Obtaining Blocks of Coal
-Blocks of coal cannot be found naturally in the world but can be created through the following methods:
-| Method | Input | Output |
+## 获取
+### 获取煤炭块
+煤炭块不会自然生成于世界中，你可以用下面的方法获得铁块：
+| 方法 | 输入 | 产出 |
 | ------------- | ------------- | ------------- |
-| Crafting <br> [Compacting](Mechanical-Press) | 9 Coal | 1 Block of Coal |
+| Crafting <br> [压缩](Mechanical-Press) | 9 煤炭 | 1 煤炭块 |
 
-### Obtaining Charcoal
-Charcoal is a drop when mining [Campfires](http:/minecraft.gamepedia.com/Campfire) with a [[Mechanical Drill]] or any pickaxe not enchanted with [Silk Touch](http://minecraft.gamepedia.com/Silk_Touch). It can be created through the following methods:
-| Method | Input | Output |
+### 获取木炭
+你可以使用[[动力钻头]]，或者任何未附魔[精准采集](http://minecraft.gamepedia.com/Silk_Touch) 破坏 [营火](http:/minecraft.gamepedia.com/Campfire) 来获得木炭。你可以用下面的方法获得木炭：
+| 方法 | 输入 | 产出 |
 | ------------- | ------------- | ------------- |
-| Smelting | 1 [Log](Wood) or [[Wood]] | 1 Block of Coal |
+| 冶炼 | 1 [原木](Wood) 或者 [[去皮原木]] | 1 煤炭块 |
 
-### Obtaining Coal
-Coal is a drop when mining Coal Ore with a [[Mechanical Drill]] or any pickaxe not enchanted with [Silk Touch](http://minecraft.gamepedia.com/Silk_Touch). It can also be found in loot chests or created through the following methods:
-| Method | Input | Output |
+### 获取煤炭
+你可以使用[[动力钻头]]，或者任何未附魔[精准采集](http://minecraft.gamepedia.com/Silk_Touch) 破坏煤矿石来获得煤炭。煤炭有时也会出现在战利品箱，你也可以用下面的方法获得煤炭
+| 方法 | 输入 | 产出 |
 | ------------- | ------------- | ------------- |
-| Crafting <br> [Mixing](Mechanical-Mixer) | 1 Block of Coal | 9 Coal |
-| Smelting | 1 Coal Ore | 1 Coal |
-| [Crushing](Crushing-Wheels) | 1 Coal Ore | 1 Coal <br> 2 additional Coal (30% chance each) <br> 1 [[Cobblestone]](12% chance) |
+| 合成 <br> [搅拌](Mechanical-Mixer) | 1 煤炭块 | 9 煤炭 |
+| 冶炼 | 1 煤炭矿 | 1 煤炭 |
+| [粉碎](Crushing-Wheels) | 1 煤炭矿 | 1 煤炭 <br> 2 额外煤炭 (30% 每个额外产物概率) <br> 1 [[圆石]](12% 概率) |
 
-### Obtaining Coal Ore
-Coal Ore generates in underground veins throughout the world and can be obtained by mining with any pickaxe enchanted with [Silk Touch](http://minecraft.gamepedia.com/Silk_Touch). It cannot be created through any method.
+### 获取煤矿石
+煤炭生成于地底矿脉中，遍布在世界的每个角落。使用带有[精准采集](http://minecraft.gamepedia.com/Silk_Touch)的镐子可以挖掘下煤矿石。它无法通过其它方法进行制造。
 
-## Usage
-Coal, charcoal, and blocks of coal can all be used to power [Furnaces](http://minecraft.gamepedia.com/Furnace), [Smokers](http://minecraft.gamepedia.com/Smoker), [Blast Furnaces](http://minecraft.gamepedia.com/Blast_Furnace), and [[Furnace Engines|Furnace Engine]]. They can also be used in the following recipes:
-
-| Method | Input  | Output |
+## 用途
+煤炭，木炭以及煤炭块都可以用来为[熔炉](http://minecraft.gamepedia.com/Furnace), [烟熏炉](http://minecraft.gamepedia.com/Smoker), [高炉](http://minecraft.gamepedia.com/Blast_Furnace), 以及[[熔炼|Furnace Engine]]供能。
+它们也可以作为以下配方的原料：
+| 方法 | 输入  | 产出 |
 | ------------- | ------------- | ------------- |
-| [Crushing](Crushing-Wheels) <br> [Milling](Millstone) | 1 Charcoal | 1 [Black Dye](Dye) <br> 2 [Gray Dye](Dye) (10% chance each) |
-| [Crushing](Crushing-Wheels) <br> [Milling](Millstone) | 1 Coal | 2 [Black Dye](Dye) <br> 1 [Gray Dye](Dye) (10% chance) |
+| [粉碎](Crushing-Wheels) <br> [研磨](Millstone) | 1 木炭 | 1 [黑色染料](Dye) <br> 2 [灰色染料](Dye) (10% 每个额外产物概率) |
+| [粉碎](Crushing-Wheels) <br> [研磨](Millstone) | 1 煤炭 | 2 [黑色染料](Dye) <br> 1 [灰色染料](Dye) (10% 概率) |
