@@ -2,7 +2,7 @@
 
 ## 合成
 
-需要 1 木棍 and 1 [[安山机壳]]
+需要 1 木棍 以及 1 [[安山机壳]]
 
 ![](https://i.imgur.com/jGuznzF.png)
 
