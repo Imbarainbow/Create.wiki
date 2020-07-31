@@ -1,80 +1,79 @@
-_Punches_, _Uses_, and _Activates_. This machine will try to _imitate_ a _player_ as a best as it can. _Takes_ and _Deposits_ _items_ into an adjacent _Inventory_. Can be assigned an item-stack as a _filter_.
+_攻击_，_使用_，以及 _激活_。这个机器会竭尽所能地 _模仿_ 一个 _玩家_ 的行为。_拿取_ 以及 _存储_ _物品_ 到一个相邻的 _存储方块_ 中。可以通过物品来作为一个 _过滤器_。
 
 ![](https://i.imgur.com/DHKEtuO.jpg)
 
-The Deployer is a component that is extremely versatile in use. It can simulate several interactions that would otherwise be done manually. In order to run, it needs constant rotational force, and its speed correlates to the rotational speed of the input.  
+机械手是一个广泛使用的组件。它可以模拟几种玩家的交互方式。它需要一个恒定的旋转动力来维持运行，且其运行速度与输入的转速相关联。
 
-## Setting up
+## 安装
 
-* Deployers activate in the block space that is **2m in front of them**. Between the active area and the deployer can be any other block, it will be ignored/phased through.
-* When the Deployer is supposed to use items, they can either be handed to it via right-click, or from an inventory anywhere adjacent to the component. To ensure that Deployers pull items from inventories, apply a [[filter to its filter slot|Filtering]], matching only the desired items. 
-* Using a **Wrench** on the front face of a Deployer toggles the mode between **Use** and **Attack**. This corresponds to whether a player would click with the right or the left mouse button.
-* When a Deployer **obtains items** from activating something, it will dispose of them once retracted. If there is no inventory adjacent to it, the items will simply be ejected at the back.
-
+* 机械手在离它 **2格远的** 方块中使用。在机械手以及活动区域之间可以防止任意方块，且这些方块将被忽略/逐步进行。
+* 当机械手要使用物品时，可以通过右键单击或从相邻的存储方块中将物品移交给他们。为了确保机械手可以从存储方块中提取正确物品，请使用[[过滤器|Filtering]]来匹配所需要的物品。
+* 在机械手正面使用 **扳手** 可以使机械手在 **使用** 和 **攻击** 模式中切换。对应到玩家就是使用右键单击还是左键单击。
+* 当一个机械手通过激活某个物品从而 **获取物品** 时，它会在收回时立马对物品进行处理。如果在附近没有存储方块，那么物品就会被弹出到后方，反之则是到存储方块中。
 ![](https://i.imgur.com/tHfYdsn.jpg)
 
-This Deployer is set up to only activate when an **Empty Bucket** is held (filter slot). Since there is a chest next to it and it has a filter, it will wait until it's able to pull one from the inventory. Once activated, the filled buckets will be dropped back into the chest.
+这个机械手被设置成只有手持一个 **空桶** （过滤槽）时才会激活。由于旁边有一个箱子，并且b被设置了过滤器，所以只有它能从箱子中取出一个空桶时才会被激活。一旦激活，装满的水桶将被放回箱子。
 
 <br><br><br>
 
-## Usage Scenarios
+## 使用场景
 
 ![](https://i.imgur.com/1r2QH2S.jpg)
-**Block activation**: Use mode; no held items. Examples:
-* Opening doors
-* Pushing buttons
-* Pulling a [[Hand Crank]]
-* Clearing a [[Basin]]
+**激活方块**：使用模式 无物品。例子：
+* 开门
+* 按按钮
+* 转动 [[手摇曲柄]]
+* 清空 [[工作盆]]
 <br>
 
 ![](https://i.imgur.com/V3l6UZZ.jpg)
-**Using items on Blocks**: Use Mode with held item. Examples:
-* Igniting TNT (image)
-* Stripping logs
-* Fertilizing Saplings
-* Picking up or Placing Fluids
+**在方块上使用物品**：使用模式 拿取物品。例子：
+* 引燃TNT
+* 为原木去皮
+* 为树苗施肥
+* 收集或放置液体
 <br>
 
 ![](https://i.imgur.com/IUcm1DD.png)
-**Using items**: Use Mode with held item, no block in active area. Examples:
-* Automated [[Sandpaper]] polishing (image)
-* Milking Cows
-* Shearing Sheep
-* Throwing Snowballs or Eggs
-* Eating Consumables (Has no purpose)
+**使用物品**：使用模式 拿取物品，在活动区域内无方块。例子：
+* 自动 [[砂纸]] 抛光
+* 取牛奶
+* 剪羊毛
+* 丢雪球或鸡蛋
+* 食用消耗品（没有目的的）
 <br>
 
 ![](https://i.imgur.com/Y4ofR9C.jpg)
-**Placing Blocks**: Use Mode with held block, no block in active area.
-* Simulates placing a block with the held item
+**放置方块**：使用模式 拿取方块，在活动区域内无方块。例子：
+* 模拟放置方块
 <br>
 
 ![](https://i.imgur.com/DytyxmG.jpg)
-**Punching Blocks**: Attack Mode; no held items. Example:
-* Activating Note Blocks (image)
+**使用方块**：攻击模式; 无物品， 例子：
+* 激活音符盒
 <br>
 
 ![](https://i.imgur.com/S9k0YXl.jpg)
-**Attacking Entities**: Attack Mode; no block in active area.
-* Drops player-specific entity drops
-* Killed entities do not spawn experience orbs
+**攻击敌人**：攻击模式; 在活动区域内无方块。
+* 掉落玩家攻击才能掉落的物品
+* 击杀实体但不会掉落经验球
 <br>
 
 ![](https://i.imgur.com/gVbi9Gm.jpg)
-**Breaking Blocks with Item**: Attack Mode with held item; block in active area.
-* Simulates breaking the block with the held item.
+**挖掘方块**：攻击模式 拿取物品; 有方块在活动区域，例子：
+* 模拟使用手持的物品挖掘方块。
 
 <br><br>
 
-## Item Display
+## 展示物品
 ![](https://i.imgur.com/gnkxwUi.jpg)  
-Vertical Deployers in Use mode will present their held items in a more aesthetic fashion.  
-Once rotation is supplied, they will still activate normally.
+竖直放置的在使用模式下的机械手会以一个更艺术性的方式展示他们手持的物品。
+即使为它们提供动力，它们仍然会展示物品。
 
 <br><br>
 
-## Portability
+## 便携性
 ![](https://i.imgur.com/Y9aabgZ.jpg)
-* Deployers can be mounted on [[Moving Contraptions]]. They will activate just like they would when stationary, once for every block position they visit.
-* Deployers hold on to their items and filter when moved, however they will not be rendered.
-* If [[Portable Inventories]] are mounted on the same structure, the moving Deployer will use those similarly to the adjacent inventories in stationary Mode. On the structure they do not have to be adjacent.
+* 机械手可以被安装在 [移动装置](Moving-Contraptions) 上。它们会像静止时一样激活且每经过一个方块都会激活一次。
+* 机械手会保持手持的物品以及设定好的过滤，只是不会被渲染。
+* 如果机械手和 [[便携存储]] 被安装在同一结构上。那么机械手就会像在不移动时那样使用库存，只是他们在结构上时不必相邻。
