@@ -1,7 +1,6 @@
+机械动力中许多机器都需要供能后才可以运行。这个能量被称为旋转动力或 _旋转_。机械动力中也有几个机器可以通过不同方式来产生旋转动力，他们通常被称为 _应力产生装置_ 。仅仅依靠应力产生装置并不能让你有效地推进模组流程，你还需要将产生的旋转动力传递给需要的机器。机械动力中有许多方块可以实现这个功能。所以你最好还是要多模块地协同发展，才能熟悉各个模块的功能以及如何协作运行。在较为艰苦的环境中了解不同的处理复杂的连接问题的方法是极其重要的。[在下方](#目录) 你将找到应力产生装置的一个列表及其简要说明，以及了解如何传递旋转动力。
 
-机械动力中许多机器都需要供能后才可以运行。这种能量被称为旋转动力或 _旋转_。机械动力中也有几个机器可以通过不同方式来产生旋转动力，他们通常被称为 _应力产生装置_ 。仅仅依靠应力产生装置并不能让你有效地推进模组流程，你还需要将产生的旋转动力传递给需要的机器。机械动力中有许多方块可以实现这个功能。所以你最好还是要多模块地协同发展，才能熟悉各个模块的功能以及如何协作运行。在较为棘手的情境下，学习如何处理不同的复杂连接问题的方法是极其重要的。[在下方](#目录) 你将找到应力产生装置的一个列表及其简要说明，以及了解如何传递旋转动力。
-
-你可以将多个应力产生装置连接在一起，使得整个应力网络有更大的应力及容量。当你向应力网络添加 新的应力产生装置时，你需要先检查一下是否与要连接的应力网络旋转方向一致，这是十分重要的。当你将两个旋转方向不同的组件连接到一起时，这些组件会断裂，从而无法运行。但是，要排除这个故障也很直接，很简单——你只需要使你应力产生装置反转，从而与整个应力网络向同一方向旋转就可以解决问题。
+可以将多个应力产生装置连接在一起，使得整个应力网络有更大的应力及容量。当你向应力网络添加 新的应力产生装置时，你需要先检查一下是否与要连接的应力网络旋转方向一致，这是十分重要的。当你将两个旋转方向不同的组件连接到一起时，这些组件会断裂，从而无法运行。但是，要排除这个故障也很直接，很简单——你只需要使你应力产生装置反转，从而与整个应力网络向同一方向旋转就可以解决问题。
 
 ### 目录
 应力产生装置
@@ -14,7 +13,7 @@
 * [齿轮](#齿轮)
 * [传送带](#传送带)
 * [连携齿轮箱](#连携齿轮箱)
-* [齿轮箱](#齿轮箱)
+* [十字齿轮箱](#十字齿轮箱)
 * [红石齿轮箱](#红石齿轮箱)
 * [离合器](#离合器)
 
@@ -22,11 +21,11 @@
 
 ### 水车
 
-水车是一种最基本的应力产生装置。水车这个概念听起来很让人感到熟悉，尤其是对于经常玩模组的人来说。想要使水车旋转，你需要做的只是要使得它周围有水流动。你需要注意水流的方向，因为当水流反方向流动时，水车只会以一半的速度运行。
+水车是一种最基本的应力产生装置。水车这个概念听起来应该是十分熟悉的，特别是对于经常玩模组的人来说。为了使水车旋转，你需要做的只是要使得它周围有水流动。你需要注意水流的方向，因为当水流反方向流动时，水车只会以一半的速度运行。
 
 ![Water Wheel GIF](https://cdn.discordapp.com/attachments/622867820170182676/690321105470488656/ezgif.com-crop.gif)
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
 ### 鼓风机
 
@@ -34,7 +33,7 @@
 
 ![Encased Fan Gif](https://cdn.discordapp.com/attachments/622867820170182676/690324607391367308/ezgif.com-crop_1.gif)
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
 ### 熔炼引擎
 
@@ -42,7 +41,7 @@
 
 ![Furnace Engine Gif](https://cdn.discordapp.com/attachments/622867820170182676/690327358540218443/ezgif.com-crop_2.gif)
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
 ## 传输装置
 
@@ -52,59 +51,59 @@
 
 ![Shaft.gif](https://cdn.discordapp.com/attachments/622867820170182676/690250411147264179/ezgif.com-resize.gif)
 
-Shafts also come in a encased variant, they have the same functionality, just look a bit different 
+传动杆也有经过包装后的外观，它们功能相同，只是看起来有些不一样而已。
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
-### Cogwheel
+### 齿轮
 
-While cogwheels can be used as fancy looking shafts, their main use is a little different. They will relay rotation sideways to other cogwheels while keeping the axis of rotation. Directly adjacent cogwheels will also reverse the direction of rotation.<br>
-When mixing large and small cogwheel the [[speed of rotation|Changing Gears]] will also change<br>
-Two large cogwheels at an 90° Angle allow for the axis of rotation to be changed.
+齿轮也可以作为传动轴使用，但它们的主要用途有些许不同。齿轮会在传递旋转动力的同时，将旋转传递给与之相邻的其他齿轮。直接相邻的齿轮的旋转方向是相反的。<br>
+当混用大齿轮以及小齿轮时 [[旋转速度|Changing Gears]] 也会相应改变。<br>
+两个成 90° 的大齿轮可以在转角处传递旋转。
 
 ![Cogwheels GIF](https://cdn.discordapp.com/attachments/622867820170182676/690330887019430048/ezgif.com-optimize.gif)
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
-### Belt
+### 传送带
 
-To place down belts you will need 2 shafts facing in the same direction. They can be placed in 3 orientations, horizontal, _vertical_ or _diagonal_ at an _45° angle_ (see below for some examples). Click on the first shaft and you will see some particle effects to where you are looking. When looking at a valid second shaft, these particles will turn green. Once you got a belt in place, it will relay rotation between the two shafts while keeping rotation and speed the same. You can also click a shaft onto any piece of a belt to insert an additional pulley that you can connect components to. Belts can also move items btw, check [[this page|Belts]] for more info on that.
+你需要两个朝向相同的传动杆来放置传送带。传送带可以以 3 种形式被放置， _水平_ _垂直_ 以及 _45°角倾斜_（参考下方的图片）。手持传送带并右键单击一个传动杆，之后你会看到一些例子效果，然后将你的视角移动到你想连接的第二根传动杆上，若粒子效果变成绿色，则说明可以在这个传动杆上放置传送带。当传送带被放置后，他会在两个传动杆之间传递转动，同时保持转向以及速度不变。你也可以手持传动杆右键单击传送带的任意位置来添加一根旋转轴，这时，你就可以通过这根传动杆来将其他的组件连接到传送带上。传送带也可以用来运输物品，参考 [[这一页|Belts]] 来获取更多信息。
 
 ![Belt GIF](https://cdn.discordapp.com/attachments/622867820170182676/690333458144559335/ezgif.com-crop_4.gif)
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
-### Encased Belt
+### 连携齿轮箱
 
-Encased Belts will not transfer items, but are a bit more versatile than their normal counterpart when it comes to relaying rotation. You can connect any number of encased belts in a straight line to form a small network that will all relay the same rotation and speed. They will change their texture to visualize a proper connection if done correctly. This way you can also change the axis of rotation a little easier.
+连携齿轮箱不会传递物品，但是在传递旋转这一方面比传送带要灵活很多。你可以直线连接任意数量的连携齿轮箱来形成一个小型的网络，且该网络将以相同转速运行。如果操作正确，他们会改变材质来使得这些连接可视化。通过这种方式，你也可以更加简单地改变旋转轴。
 
 ![Encased Belt GIF](https://cdn.discordapp.com/attachments/622867820170182676/690334847625200028/ezgif.com-crop_5.gif)
 
-The analog belt pulley is a more advanced version of an encased belt that also allows some change in speed. Read more on that [[here|Changing Gears#analog-belt-pulley]].
+可调节连携齿轮箱是一种更高级的连携齿轮箱，不过它可以改变转速。可以通过阅读 [[这个页面|Changing Gears]] 来获取更详细的信息。
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
-### Gearbox
+### 十字齿轮箱
 
-The gearbox is a simple block that relays rotation between 4 of its faces while reversing straight connections.
+十字齿轮箱是一种简单的，可以在其 4 个面传递旋转的方块。注意：使用十字齿轮箱会改变旋转方向。
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
-### Gearshift
+### 红石齿轮箱
 
-The gearshift is a simple block that acts like a shaft while unpowered, but will reverse direction of rotation when a Redstone signal is applied
+当没有红石信号输入时，红石齿轮箱与普通传动杆没什么区别。一旦接收到红石信号，红石齿轮箱就会改变旋转方向。
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
-### Clutch
+### 离合器
 
-The clutch is a simple block that acts like a shaft while unpowered, but will stop conveying rotation entirely when a Redstone signal is applied
+当没有红石信号输入时，离合器是与普通传动杆没什么区别。一旦接收到红石信号，离合器就会完全停止传递旋转。
 
-[\[^\]](#Table-of-Contents)
+[\[^\]](#目录)
 
 ***
 
-### Gallery
+### 图库
 
 ![](https://i.imgur.com/A0Zqdb3.jpg)
 
