@@ -41,28 +41,28 @@
 
 ![](https://i.imgur.com/oauDUXX.png)
 
-The left example is invalid due to the extraneous Crafter facing the Crafter with the stick. The middle example is valid due to the extraneous Crafter having a slot cover，thus making a complete recipe. The right example is valid due to the extraneous Crafter not facing the arrow recipe Crafters，and thus not being considered by it.
+左侧的示例是无效的，因为有个没有任何物品的动力制造器。中间的示例是有效的，因为多余的动力制造器上放有盖板。右侧的示例也是有效的，因为无关的那个动力制造器并没有指向要进行合成的动力制造器，所以它被忽略了。
 
-## Connecting
+## 连接
 
-Mechanical Crafters which are connected together will share an inventory. Inserting items into one Crafter in a group of connected Crafters will fill each Crafter in a random but consistent order. Connections between Crafters do not affect recipe validation in any way.
+连接在一起的动力制造器会共享库存。如果你如下图所示，通过一个动力制造器向一组动力制造器中输入物品，这些机器也会以一个随机但一致的顺序填充每个动力制造器。动力制造器的链接并不会影响合成配方的验证。
 
-Mechanical Crafters which have slot covers are still able to connect to other Crafters，allowing for certain recipes to be chained in series and autocrafted in parallel.
+放有盖板的动力制造器也能与其他的动力制造器相连，这就使得可以将某些合成配方串联从而形成最终产物。
 
 ![](https://i.imgur.com/R9aGbJY.png)
 
-## Output
+## 输出
 
-Once a recipe is assembled in the final Crafter，the item will either be placed into the inventory of the block the Crafter faces，or will be ejected into the world if no such block exists.
+一旦在最后的动力制造器中完成了合成配方，产出将会被放入最后的动力制造器面前的存储方块中。若不存在存储方块，则会将产出弹出到世界中。
 
 ![](https://i.imgur.com/2iTEzZO.png)
 
-If the final Crafter directs the finished product back into the recipe，the item will never leave the Crafters and must be manually removed by a player.
+如果最后的动力制造器将产出又引回合成配方中，那么该产物不会自动地输出而是需要玩家手动地取出。If the final Crafter directs the finished product back into the recipe，the item will never leave the Crafters and must be manually removed by a player.
 
-## Mechanical Crafting Specific Recipes
+## 动力制造器专属合成配方
 
-Certain recipes cannot be crafted with regular crafting tables and require the use of Mechanical Crafters. These recipes are the [[Integrated Circuit]]，the [[Gilded Quartz Tools|Gilded Quartz Toolset]]，the [[Furnace Engine]]，the [[Crushing Wheel]]，and the [[Flywheel]].
+有一些合成配方无法通过普通的合成台进行制作，这时就可以通过动力制造器来合成。这些合成配方是：[[集成电路板]]，[[玫瑰石英工具|Gilded Quartz Toolset]]，[[熔炼引擎]]，[[粉碎轮]]，以及 [[飞轮]]。
 
-## Further Information
+## 更多信息
 
-Mechanical Crafters are explained in Simibubi's video [Exploring Create 0.2](https://youtu.be/Pbogc_SHeZc?t=960) at 16:00. Enable Closed Captions to see commentary.
+Simibubi 的视频在 16:00 处详细讲解了动力制造器 [Exploring Create 0.2](https://youtu.be/Pbogc_SHeZc?t=960)
