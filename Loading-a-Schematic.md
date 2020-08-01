@@ -39,25 +39,25 @@ _(蓝图与笔也可以)_
 
 ![](https://i.imgur.com/qomz806.png)
 
-The Coordinates are number inputs，the other options can be cycled with the **Mouse Wheel**.
+坐标需要你输入数字，其他选项都可以通过 **滚轮** 修改。
 
-* Put your desired coordinates in the respective inputs and press **E** or **ESC** to close & confirm.
-* If you have comma-separated coordinates `x,y,z` saved on your clipboard，just hit **Ctrl-V** anywhere in the GUI to insert them directly.
+* 输入你需要的坐标后按 **E** 或者 **ESC** 来确认并关闭界面。
+* 如果你复制了带有逗号分隔的坐标 `x,y,z`，只需要 GUI 界面按下 **Ctrl-V** 来直接输入复制的坐标。
 
 ### 微调
-Once the initial Position is set，a Hologram of the structure will appear (unless the Schematic is owned by another player).  
-**Note**: No blocks have been placed yet，it is merely a preview. You can walk through the hologram and it is invisible to other players.  
-From here you can use the tools to further adjust the positioning.
+当你设置完初始位置后，将会显示该结构的全息图 (除非该蓝图由其他玩家所拥有)。
+**注意**：这时并没有方块被放置，只是提供预览效果。只有你能查看这个全息图，其他玩家并不会看到。
+在这一步，你可以使用工具来进一步地调整结构的位置。
 
 ![](https://i.imgur.com/XjIAW97.png)
 
-**Scrolling** while [**Left-Alt**] is held will let you cycle between the options and show a little explanation on how to control them. 
-* The **Move**，**Rotate** and **Flip** tools are used by pointing at a side of the Schematic，holding down **Ctrl** and then using the **Mouse Wheel**.  
-It takes some getting used to，but it allows you to cycle your **Hotbar** in emergencies.
-* The **Deploy** tool allows you to repeat the initial positioning with the cursor.  
-You can also tweak the coordinates with **Sneak**+**Right-click** at any point.
-* In **Creative Mode**，there is an additional option called **Print**，which will proceed to instantly placing the actual blocks of the Structure in the world at the currently shown position and orientation.  
-After printing，the blueprint persists and can be Deployed again if needed.
+按住 [**左-Alt**] 并 **滚动** 可以使你修改不同的选项，并显示一些有关如何控制他们的说明。
+* 使用 **移动**，**转动** 以及 **翻转** 工具的方法如下。先指向蓝图的一边，按住 **Ctrl** 然后使用 **鼠标滚轮**。
+这需要一段时间来适应，但这个可以让你在经济情况下选择你的 **快捷栏**。
+* **部署** 工具使得你可以使用光标来重复初始定位。
+你也可以通过在 **潜行状态** 下 **右键单击** 来修改这些坐标。
+* 在 **创造模式** 下，还会有一个叫 **打印** 的附加选项，它将直接把蓝图中的结构放置在选定的位置及方向上。
+在打印后，这个蓝图依然存在，并可以根据需要重新进行部署。
 
-In **Survival Mode**，you are now ready to have this Schematic built by a [Schematicannon](https://github.com/Imbarainbow/Create/wiki/Schematicannon).  
-Follow the [Printing workflow](https://github.com/Imbarainbow/Create/wiki/Printing-a-Schematic) to learn how to use the cannon effectively.
+在 **生存模式** 中，你可以使用 [蓝图加农炮](https://github.com/Imbarainbow/Create/wiki/Schematicannon) 来构建这张蓝图。
+参考 [打印流程](https://github.com/Imbarainbow/Create/wiki/Printing-a-Schematic) 来了解蓝图加农炮是如何使用的。
