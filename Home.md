@@ -11,7 +11,7 @@
 * [应力的容量及影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/Stress-Units,-Capacity-and-Impact)
 * [[材料|Create's Materials]]
 
-### 模块Modules
+### 模块
 * [机械动力|蓝图](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Schematics)
 * [机械动力|探索](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Curiosities)
 * [机械动力|装饰](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Palettes)
