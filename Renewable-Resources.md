@@ -1,6 +1,4 @@
-Many items can be farmed renewably in Create but not in vanilla Minecraft. Still other items that can be farmed in Create are renewable in vanilla Minecraft but cannot be farmed，such as items obtained through trading.
-
-许多获取可再生资源的方法都是从刷石机开始的。要制作一个刷石机，你需要一桶水和一桶岩浆。然后你就可以从刷石机中获取无穷无尽的圆石。通过机械动力中独有的方式处理这些圆石，你就可以轻松地获取许多的资源。
+许多获取可再生资源的方法都是从刷石机开始的。你需要一桶水和一桶岩浆来制作刷石机。然后你就可以从刷石机中获取无穷无尽的圆石。然后再通过机械动力中独有的方式处理这些圆石，你就可以轻松地获取许多的资源。
 
 ## 在机械动力中可再生的物品
 | 物品  | 在原版生存中是否可再生？ | 在机械动力中获取他们的方法 |
