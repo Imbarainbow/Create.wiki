@@ -1,42 +1,29 @@
-Create allows you to move and animate block structures of any shape or form. This feature is extremely powerful as it proves useful in the field of automation, transportation and aesthetics. 
+在机械动力中，你可以以任意形式来移动并激活一个方块结构。这些结构在自动化，运输以及美学领域已经被证明是十分有效的。
 
 <moving stuff>
 
-In order to get the most out of this mechanic, it is helpful to know about the components and interactions involved in creating such structures.
-
-1. [[Contraption Controllers|Moving-Contraptions#Contraption-Controllers]]  
-2. [[Contraption Assembly and Chassis Blocks]]  
-3. [[Portable Storage]]
-4. [[Portable Actors]]
+如果你需要充分利用这种结构，你需要了解创建这些结构所需要的的组件及其交互方式。
+1. [[结构控制|Moving-Contraptions#结构控制]]  
+2. [[精密装配以及底盘]]  
+3. [[便携式存储]]
 
 <br><br><br>
 
-## Contraption Controllers
+## 结构控制
 
-* Depending on the use case, different controllers can be used for mounting your structure. Some push, some pull, some rotate and some do it all at once.
-* These blocks have specific spaces where the anchor of the structure needs to be, and some can be configured to react differently to being stopped.
+* 根据不同的使用情况，你可以选择不同的控制器来安装结构。推，拉，旋转，亦或是将上述操作全部完成。
+* 这些方块需要一个由结构锚点确定的特定空间。你可以通过配置来使得这些方块在停止时有不同的反应。
 
 <br>
 
-### Mechanical Piston
+### 动力活塞
 ![](https://i.imgur.com/8UQa22n.jpg)
-**Mechanical Pistons** are kinetically powered counterparts to Minecraft's pistons. As such, they can push **a line of blocks** in front of them, and if sticky, pull the closest one back.  
-However, Create's pistons do not work on their own. They require [[Piston Extension Poles]] added at the back, in order to be able to extend. When rotated, the piston will extend exactly as far as poles have been added to the back, rather than just 1 block space.
+**动力活塞** 是与原版活塞类似的，由旋转动力所驱动的活塞。这样一来，他们可以推动他们面前的 **一排的方块**，并且如果是粘性动力活塞的话，则会像原版粘性活塞一样，将最近的方块粘住。
+但是，动力活塞并不能单独工作。需要在后面添加 [[活塞杆]] 来拓展它的运动范围。当收到旋转动力，动力活塞就会根据所添加的活塞杆的数量，尽可能地前伸，而不是仅仅 1 格方块的距离。
 
-### Rope Pulley
+### 绳索滑轮
 ![](https://i.imgur.com/9K1UeMu.jpg)
 
-### Mechanical Bearing
+### 动力轴承
 ![](https://i.imgur.com/Xl6JTqE.jpg)
 
-### Clockwork Bearing
-
-### Minecart Assembler
-
-<br>
-
-## Contraption Assembly and Chassis Blocks
-
-### Movement Modes
-
-### Chassis Blocks
