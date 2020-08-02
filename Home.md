@@ -9,7 +9,7 @@
 ### 核心特色
 * [在机械动力中的基本转动](https://github.com/ImbaRainbow/Create.Wiki/wiki/The-Basics-of-Rotation-in-Create)
 * [应力的容量及影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/Stress-Units,-Capacity-and-Impact)
-* [[材料|Create's Materials]]
+* [[材料|机械动力中的原材料]]
 
 ### 模块
 * [机械动力|蓝图](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Schematics)
