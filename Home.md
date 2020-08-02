@@ -18,6 +18,6 @@
 
 
 感谢你游玩本模组，也请期待我们在未来更新中为你们带来的新创意以及新玩法。
-我们将永远感谢那些在[Issue Tracker](https://github.com/simibubi/Create/issues)上为我们提供bug，提供建议的人。
+我们将永远感谢那些在 [Issue Tracker](https://github.com/simibubi/Create/issues) 上为我们提供bug，提供建议的人。
 
 
