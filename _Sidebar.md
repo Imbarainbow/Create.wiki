@@ -14,6 +14,6 @@
 &nbsp; &nbsp; [[红石组件|Redstone-Utility]]
 
 ### 模块
-&nbsp; &nbsp; [[机械动力：蓝图|Create Schematics]]<br>
-&nbsp; &nbsp; [[机械动力：探索|Create Curiosities]]<br>
-&nbsp; &nbsp; [[机械动力：装饰|Create Palettes]]
+&nbsp; &nbsp; [[机械动力丨蓝图|Create Schematics]]<br>
+&nbsp; &nbsp; [[机械动力丨探索|Create Curiosities]]<br>
+&nbsp; &nbsp; [[机械动力丨装饰|Create Palettes]]
