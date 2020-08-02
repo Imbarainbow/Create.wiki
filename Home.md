@@ -7,14 +7,14 @@
 * [反馈和帮助](https://discordapp.com/invite/hmaD7Se) 提出问题及建议的渠道。
 
 ### 核心特色
-* [在机械动力中的基本转动](https://github.com/ImbaRainbow/Create.Wiki/wiki/The-Basics-of-Rotation-in-Create)
-* [应力的容量及影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/Stress-Units,-Capacity-and-Impact)
+* [机械动力中的基础转动](https://github.com/ImbaRainbow/Create.Wiki/wiki/机械动力中的基础转动)
+* [应力单元，应力量以及应力影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/应力单元，应力量以及应力影响)
 * [[材料|机械动力中的原材料]]
 
 ### 模块
-* [机械动力|蓝图](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Schematics)
-* [机械动力|探索](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Curiosities)
-* [机械动力|装饰](https://github.com/ImbaRainbow/Create.Wiki/wiki/Create-Palettes)
+* [机械动力|蓝图](https://github.com/ImbaRainbow/Create.Wiki/wiki/机械动力|蓝图)
+* [机械动力|探索](https://github.com/ImbaRainbow/Create.Wiki/wiki/机械动力|探索)
+* [机械动力|装饰](https://github.com/ImbaRainbow/Create.Wiki/wiki/机械动力|装饰)
 
 
 感谢你游玩本模组，也请期待我们在未来更新中为你们带来的新创意以及新玩法。
