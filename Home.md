@@ -9,7 +9,7 @@
 ### 核心特色
 * [机械动力中的基础转动](https://github.com/ImbaRainbow/Create.Wiki/wiki/机械动力中的基础转动)
 * [应力单元，应力量以及应力影响](https://github.com/ImbaRainbow/Create.Wiki/wiki/应力单元，应力量以及应力影响)
-* [[材料|机械动力中的原材料]]
+* [材料](https://github.com/Imbarainbow/Create/wiki/机械动力中的原材料)
 
 ### 模块
 * [机械动力|蓝图](https://github.com/ImbaRainbow/Create.Wiki/wiki/机械动力|蓝图)
