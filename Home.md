@@ -12,9 +12,9 @@
 * [材料](https://github.com/Imbarainbow/Create/wiki/机械动力中的原材料)
 
 ### 模块
-* [机械动力|蓝图](https://github.com/ImbaRainbow/Create/wiki/机械动力|蓝图)
-* [机械动力|探索](https://github.com/ImbaRainbow/Create/wiki/机械动力|探索)
-* [机械动力|装饰](https://github.com/ImbaRainbow/Create/wiki/机械动力|装饰)
+* [机械动力|蓝图](https://github.com/ImbaRainbow/Create/wiki/机械动力丨蓝图)
+* [机械动力|探索](https://github.com/ImbaRainbow/Create/wiki/机械动力丨探索)
+* [机械动力|装饰](https://github.com/ImbaRainbow/Create/wiki/机械动力丨装饰)
 
 
 感谢你游玩本模组，也请期待我们在未来更新中为你们带来的新创意以及新玩法。
